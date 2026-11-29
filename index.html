@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Silvina Racigh</title>
+    <!-- Bootstrap 5 -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Mi hoja de estilo -->
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--Iconos-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./img/favicon.png" />
+  </head>
+  <body>
+    <header class="bg-primary">
+      <nav class="navbar navbar-dark">
+        <div class="container">
+          <a class="navbar-brand fw-bold" href="#">
+            <img class="logo" src="./img/logo.png" alt="logo" />
+          </a>
+
+          <!-- MENÚ DESKTOP -->
+          <ul class="navbar-nav d-none d-lg-flex flex-row gap-3">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#portfolio">PORTFOLIO</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#sobre-mi">SOBRE MÍ</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#habilidades">HABILIDADES</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#hobbies">HOBBIES</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#contacto">CONTACTO</a>
+            </li>
+          </ul>
+
+          <!-- MENÚ RESPONSIVE -->
+          <div class="dropdown d-lg-none">
+            <button
+              class="btn btn-outline-light dropdown-toggle"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+            >
+              MENU
+            </button>
+
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li>
+                <a class="dropdown-item" href="#portfolio">PORTFOLIO</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#sobre-mi">SOBRE MÍ</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#habilidades">HABILIDADES</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#hobbies">HOBBIES</a>
+              </li>
+              <li>
+                <a class="dropdown-item" href="#contacto">CONTACTO</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section class="hero text-bg-primary d-flex text-center py-5">
+        <div
+          class="container d-flex flex-column flex-lg-row justify-content-around align-items-center gap-3"
+        >
+          <div>
+            <h1 class="display-3 fw-bold mb-0">SILVINA RACIGH</h1>
+
+            <div
+              class="divisor d-flex align-items-center justify-content-center gap-3 py-3"
+            >
+              <hr class="border border-2 border-white opacity-100 m-0" />
+              <i class="fa-solid fa-star fs-4"></i>
+              <hr class="border border-2 border-white opacity-100 m-0" />
+            </div>
+
+            <p class="descripcion fs-5 mb-0">
+              Maquetadora Web - Entusiasta - Autodidacta
+            </p>
+          </div>
+          <img
+            src="./img/imagen.png"
+            alt="Avatar-Silvina Racigh"
+            class="img-fluid avatar"
+          />
+        </div>
+      </section>
+
+      <!-- PORTFOLIO -->
+      <section id="portfolio" class="portfolio py-5 px-3">
+        <div class="p-lg-3">
+          <h2 class="text-center fw-bold mb-3">PORTFOLIO</h2>
+
+          <!-- divisor con las estrellitas -->
+          <div
+            class="divisor d-flex align-items-center justify-content-center gap-3 mb-5"
+          >
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+            <i class="fa-solid fa-star fs-4"></i>
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+          </div>
+          <p class="text-center">
+            Estos son algunos de los proyectos que he ido desarrollando a lo
+            largo de la cursada de la materia Taller de Diseño Web. <br />A
+            medida que avanza la complejidad, aumenta tambien el desafío!
+          </p>
+        </div>
+        <div class="container">
+          <!-- empieza la grilla  -->
+          <div
+            class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 text-center"
+          >
+            <!-- > esto lo organice asi para que tenga 1 columna en el celular, 2 en la tablet y 3 en la de escritorio -->
+            <div class="col">
+              <div
+                class="proyecto"
+                data-bs-toggle="modal"
+                data-bs-target="#modalLemonPie"
+              >
+                <img
+                  src="./img/lemon-pie.png"
+                  class="img-fluid"
+                  alt="Lemon Pie"
+                />
+                <h3 class="fs-5 fw-bold mt-3">Lemon Pie</h3>
+              </div>
+            </div>
+
+            <div class="col">
+              <div
+                class="proyecto"
+                data-bs-toggle="modal"
+                data-bs-target="#modalCVBatman"
+              >
+                <img
+                  src="./img/CVBatman.png"
+                  class="img-fluid"
+                  alt="CV Batman"
+                />
+                <h3 class="fs-5 fw-bold mt-3">CV Batman</h3>
+              </div>
+            </div>
+
+            <div class="col">
+              <!-- aca le estoy poniendo que me abra el modal super -->
+              <div
+                class="proyecto"
+                data-bs-toggle="modal"
+                data-bs-target="#modalSupers"
+              >
+                <img src="./img/super.png" class="img-fluid" alt="Súpers" />
+                <h3 class="fs-5 fw-bold mt-3">Supers</h3>
+              </div>
+            </div>
+
+            <div class="col">
+              <div
+                class="proyecto"
+                data-bs-toggle="modal"
+                data-bs-target="#modalPetShop"
+              >
+                <img src="./img/petshop.png" class="img-fluid" alt="Pet Shop" />
+                <h3 class="fs-5 fw-bold mt-3">Pet Shop</h3>
+              </div>
+            </div>
+
+            <div class="col">
+              <div
+                class="proyecto"
+                data-bs-toggle="modal"
+                data-bs-target="#modalPizza"
+              >
+                <img src="./img/piza.png" class="img-fluid" alt="Pizzería" />
+                <h3 class="fs-5 fw-bold mt-3">Pizzería</h3>
+              </div>
+            </div>
+
+            <div class="col">
+              <div
+                class="proyecto"
+                data-bs-toggle="modal"
+                data-bs-target="#modalGameShop"
+              >
+                <img
+                  src="./img/gameshop.png"
+                  class="img-fluid"
+                  alt="Game Shop"
+                />
+                <h3 class="fs-5 fw-bold mt-3">Game Shop</h3>
+              </div>
+            </div>
+            <!--termina la grilla  -->
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE MI -->
+      <section id="sobre-mi" class="sobre-mi bg-secondary py-5 px-3">
+        <div class="container">
+          <h2 class="text-center fw-bold mb-3">Sobre mi</h2>
+
+          <div
+            class="divisor d-flex align-items-center justify-content-center gap-3 mb-4"
+          >
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+            <i class="fa-solid fa-star fs-4"></i>
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+          </div>
+
+          <div class="row justify-content-center g-4">
+            <div class="col-12 col-lg-4">
+              <p>
+                Me gusta la tecnología, aprender cosas nuevas y encontrar
+                desafíos que me permitan seguir creciendo. Disfruto tanto de lo
+                creativo como de lo lógico, y siempre estoy buscando
+                oportunidades para combinar ambos mundos.
+              </p>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <p>
+                En este espacio quiero compartir un poco de lo que hago, lo que
+                voy aprendiendo y los proyectos que forman parte de mi
+                recorrido. Me entusiasma la posibilidad de transformar una idea
+                en algo real y descubrir todo lo que se puede crear a través de
+                la tecnología.
+              </p>
+            </div>
+          </div>
+
+          <div class="text-center mt-4">
+            <a href="./assets/cv.pdf" class="btn btn-light text-black" download>
+              <i class="fa-solid fa-download me-2"></i>
+              Descargar CV
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- HABILIDADES -->
+      <section id="habilidades" class="py-5">
+        <h2 class="text-center">Mi caja de herramientas</h2>
+
+        <div
+          class="divisor d-flex align-items-center justify-content-center gap-3 mb-5"
+        >
+          <hr class="border border-2 border-dark opacity-100 m-0" />
+          <i class="fa-solid fa-star fs-4"></i>
+          <hr class="border border-2 border-dark opacity-100 m-0" />
+        </div>
+        <p class="text-center px-5">
+          Mi caja de herramientas sigue creciendo. Estas son algunas de las
+          tecnologías que aprendí a utilizar para darle estructura, estilo y
+          personalidad a mis proyectos.
+        </p>
+
+        <div class="herramientas container">
+          <div class="row row-cols-2 row-cols-lg-3 g-4 px-3">
+            <div class="col">
+              <div class="card h-100">
+                <div class="card-body text-center">
+                  <img
+                    src="./img/html5.png"
+                    class="img-fluid w-25 d-block mx-auto"
+                    alt="icono-html-5"
+                  />
+                  <h3 class="card-title fs-5">HTML 5</h3>
+                  <p class="card-text d-none d-md-block">
+                    Estructura y maquetación semántica
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <div class="card-body text-center">
+                  <img
+                    src="./img/css3.png"
+                    class="img-fluid w-25 d-block mx-auto"
+                    alt="icono-css3"
+                  />
+                  <h3 class="card-title fs-5">CSS3</h3>
+                  <p class="card-text d-none d-md-block">
+                    Estilos, animaciones y diseño visual
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <div class="card-body text-center">
+                  <img
+                    src="./img/bootstrap.png"
+                    class="img-fluid w-25 d-block mx-auto"
+                    alt="icono-bootstrap"
+                  />
+                  <h3 class="card-title fs-5">Bootstrap</h3>
+                  <p class="card-text d-none d-md-block">
+                    Componentes y diseño de interfaces
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <div class="card-body text-center">
+                  <img
+                    src="./img/tailwind.png"
+                    class="img-fluid w-25 d-block mx-auto"
+                    alt="icono-tailwind"
+                  />
+                  <h3 class="card-title fs-5">Tailwind CSS</h3>
+                  <p class="card-text d-none d-md-block">
+                    Diseño mediante clases de utilidad
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <div class="card-body text-center">
+                  <img
+                    src="./img/daisyui.png"
+                    class="img-fluid w-25 d-block mx-auto"
+                    alt="icono-daisyui"
+                  />
+                  <h3 class="card-title fs-5">daisyUI</h3>
+                  <p class="card-text d-none d-md-block">
+                    Componentes y personalización de temas
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="col">
+              <div class="card h-100">
+                <div class="card-body text-center">
+                  <img
+                    src="./img/github.png"
+                    class="img-fluid w-25 d-block mx-auto"
+                    alt="icono-github"
+                  />
+                  <h3 class="card-title fs-5">Git</h3>
+                  <p class="card-text d-none d-md-block">
+                    Control de versiones y publicación web
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- HOBBIES -->
+      <section id="hobbies" class="py-5">
+        <div class="container">
+          <h2 class="text-center">Más allá del código</h2>
+
+          <div
+            class="divisor d-flex align-items-center justify-content-center gap-3 mb-4"
+          >
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+            <i class="fa-solid fa-star fs-4"></i>
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+          </div>
+
+          <p class="text-center px-3">
+            Porque no todo en mi vida sucede entre etiquetas.
+          </p>
+
+          <div id="carouselHobbies" class="carousel carousel-dark slide">
+            <!-- INDICADORES -->
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#carouselHobbies"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Lectura"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselHobbies"
+                data-bs-slide-to="1"
+                aria-label="Videojuegos"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#carouselHobbies"
+                data-bs-slide-to="2"
+                aria-label="Creatividad"
+              ></button>
+            </div>
+
+            <div class="carousel-inner">
+              <!-- LECTURA -->
+              <div class="carousel-item active">
+                <div class="row justify-content-center py-5 mx-0">
+                  <div class="col-9 col-md-8 col-lg-6">
+                    <article
+                      class="hobby-card position-relative rounded-4 text-center pt-5 pb-4 px-4"
+                    >
+                      <div
+                        class="hobby-icon position-absolute top-0 start-50 translate-middle"
+                      >
+                        <i class="fa-solid fa-book-open fs-1"></i>
+                      </div>
+
+                      <h3 class="mt-3">Entre páginas</h3>
+                      <hr class="hobby-divisor mx-auto" />
+
+                      <p>
+                        La lectura es para mi un premio cuando termino de
+                        estudiar. Mis géneros favoritos son la fantasía y la
+                        ciencia ficción
+                      </p>
+
+                      <span class="small text-secondary">01 / 03</span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+
+              <!-- VIDEOJUEGOS -->
+              <div class="carousel-item">
+                <div class="row justify-content-center py-5 mx-0">
+                  <div class="col-9 col-md-8 col-lg-6">
+                    <article
+                      class="hobby-card position-relative rounded-4 text-center pt-5 pb-4 px-4"
+                    >
+                      <div
+                        class="hobby-icon position-absolute top-0 start-50 translate-middle"
+                      >
+                        <i class="fa-solid fa-gamepad fs-1"></i>
+                      </div>
+
+                      <h3 class="mt-3">Modo gamer</h3>
+                      <hr class="hobby-divisor mx-auto" />
+
+                      <p>
+                        Me encantan los videojuegos, especialmente los RPG y los
+                        mundos abiertos como World of Warcraft.
+                      </p>
+
+                      <span class="small text-secondary">02 / 03</span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+
+              <!-- CREATIVIDAD -->
+              <div class="carousel-item">
+                <div class="row justify-content-center py-5 mx-0">
+                  <div class="col-9 col-md-8 col-lg-6">
+                    <article
+                      class="hobby-card position-relative rounded-4 text-center pt-5 pb-4 px-4"
+                    >
+                      <div
+                        class="hobby-icon position-absolute top-0 start-50 translate-middle"
+                      >
+                        <i class="fa-solid fa-palette fs-1"></i>
+                      </div>
+
+                      <h3 class="mt-3">Algo de artista</h3>
+                      <hr class="hobby-divisor mx-auto" />
+
+                      <p>
+                        De vez en cuando cambio el teclado por los pinceles. Me
+                        gusta pintar, experimentar con los colores y, por alguna
+                        razón, los gatitos siempre terminan siendo los
+                        protagonistas de mis creaciones.
+                      </p>
+
+                      <span class="small text-secondary">03 / 03</span>
+                    </article>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- CONTROLES -->
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselHobbies"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselHobbies"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- CONTACTO -->
+      <section id="contacto" class="contacto py-5 px-3">
+        <div class="container">
+          <h2 class="text-center fw-bold mb-3">Contactame</h2>
+
+          <div
+            class="divisor d-flex align-items-center justify-content-center gap-3 mb-5"
+          >
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+            <i class="fa-solid fa-star fs-4"></i>
+            <hr class="border border-2 border-dark opacity-100 m-0" />
+          </div>
+
+          <div class="row justify-content-center">
+            <div class="col-12 col-md-8 col-lg-6">
+              <!-- este evento lo puse para que primero chequee los camppos del formulario rqueridos y despues abra el modal -->
+              <form
+                onsubmit="
+                  event.preventDefault();
+                  new bootstrap.Modal(
+                    document.getElementById('modalContacto'),
+                  ).show();
+                  this.reset();
+                "
+              >
+                <div class="mb-4">
+                  <label for="nombre" class="form-label">Nombre Completo</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nombre"
+                    required
+                  />
+                </div>
+
+                <div class="mb-4">
+                  <label for="email" class="form-label">Email</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    required
+                  />
+                </div>
+
+                <div class="mb-4">
+                  <label for="telefono" class="form-label"
+                    >Número de Teléfono</label
+                  >
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="telefono"
+                    required
+                  />
+                </div>
+
+                <div class="mb-3">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea
+                    class="form-control"
+                    id="mensaje"
+                    rows="4"
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-secondary">Enviar</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer text-white py-5">
+      <div class="container">
+        <div class="row text-center g-4">
+          <div class="col-12 col-md-4">
+            <h3 class="fs-5 fw-bold mb-3">MI LUGAR</h3>
+            <p class="mb-0">
+              Río Gallegos<br />
+              Santa Cruz - Argentina
+            </p>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <h3 class="fs-5 fw-bold mb-3">SIGAMOS CONECTADOS</h3>
+            <div class="d-flex justify-content-center gap-2">
+              <a
+                href="https://github.com/Syresil"
+                class="red-social text-white rounded-circle d-flex align-items-center justify-content-center"
+                target="_blank"
+              >
+                <i class="fa-brands fa-facebook-f"></i>
+              </a>
+
+              <a
+                href="https://github.com/Syresil"
+                class="red-social text-white rounded-circle d-flex align-items-center justify-content-center"
+                target="_blank"
+              >
+                <i class="fa-brands fa-instagram"></i>
+              </a>
+
+              <a
+                href="https://github.com/Syresil"
+                class="red-social text-white rounded-circle d-flex align-items-center justify-content-center"
+                target="_blank"
+              >
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+
+              <a
+                href="https://github.com/Syresil"
+                class="red-social text-white rounded-circle d-flex align-items-center justify-content-center"
+                target="_blank"
+              >
+                <i class="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-4">
+            <a href="#">
+              <img src="./img/logo.png" class="logo-footer" alt="logo" />
+            </a>
+            <p>Gracias por visitar mi sitio!</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="copyright text-white text-center py-3">
+      <small>Copyright © Mi sitio 2026</small>
+    </div>
+
+    <!-- MODALES -->
+    <!-- Modal Lemon Pie -->
+    <!-- le quite el boton porque cada container abre su modal, eso esta en la clase del container  -->
+    <div
+      class="modal fade"
+      id="modalLemonPie"
+      tabindex="-1"
+      aria-labelledby="modalLemonPieLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close ms-auto"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <h2 class="modal-title" id="modalLemonPieLabel">Lemon Pie</h2>
+
+            <!-- divisor con las estrellitas -->
+            <div
+              class="divisor d-flex align-items-center justify-content-center gap-3"
+            >
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+              <i class="fa-solid fa-star fs-4"></i>
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+            </div>
+
+            <img
+              src="./img/lemon-pie.png"
+              class="img-fluid imagen-modal"
+              alt="Proyecto Lemon Pie"
+            />
+
+            <p>
+              Este fue nuestro primer trabajo. Aprendimos a usar etiquetas de
+              titulos, listas y a insertar imagenes. Este primer trabajo no
+              tiene ni siquiera hoja de estilos!
+            </p>
+
+            <a
+              href="https://syresil.github.io/LemonPie/"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-globe"></i> Visitar Sitio
+            </a>
+            <a
+              href="https://github.com/Syresil/LemonPie"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i> Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  fin modal -->
+    <!-- Modal CV BATMAN -->
+    <!-- le quite el boton porque cada container abre su modal, eso esta en la clase del container  -->
+    <div
+      class="modal fade"
+      id="modalCVBatman"
+      tabindex="-1"
+      aria-labelledby="modalCVBatmanLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close ms-auto"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <h2 class="modal-title" id="modalCVBatmanLabel">CV Batman</h2>
+
+            <!-- divisor con las estrellitas -->
+            <div
+              class="divisor d-flex align-items-center justify-content-center gap-3"
+            >
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+              <i class="fa-solid fa-star fs-4"></i>
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+            </div>
+
+            <img
+              src="./img/CVBatman.png"
+              class="img-fluid imagen-modal"
+              alt="Proyecto CV Batman"
+            />
+
+            <p>
+              Este fue uno de los primeros trabajos que hicimos en la materia.
+              Solo tiene estilos planos y usa elementos sencillos.
+            </p>
+
+            <a
+              href="https://syresil.github.io/CVBatman/"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-globe"></i> Visitar Sitio
+            </a>
+            <a
+              href="https://github.com/Syresil/CVBatman"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i> Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  fin modal -->
+    <!-- Modal Super -->
+    <!-- le quite el boton porque cada container abre su modal, eso esta en la clase del container  -->
+    <div
+      class="modal fade"
+      id="modalSupers"
+      tabindex="-1"
+      aria-labelledby="modalSupersLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close ms-auto"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <h2 class="modal-title" id="modalSupersLabel">SUPERS</h2>
+
+            <!-- divisor con las estrellitas -->
+            <div
+              class="divisor d-flex align-items-center justify-content-center gap-3"
+            >
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+              <i class="fa-solid fa-star fs-4"></i>
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+            </div>
+
+            <img
+              src="./img/super.png"
+              class="img-fluid imagen-modal"
+              alt="Proyecto Súpers"
+            />
+
+            <p>
+              En este proyecto creé tarjetas de distintos superhéroes,
+              combinando imágenes, textos e íconos. Fue una oportunidad para
+              experimentar con la superposición de elementos y su
+              posicionamiento mediante CSS.
+            </p>
+
+            <a
+              href="https://syresil.github.io/Super/index.html"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-globe"></i> Visitar Sitio
+            </a>
+            <a
+              href="https://github.com/Syresil/Super"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i> Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  fin modal -->
+
+    <!-- Modal PetShop -->
+    <!-- le quite el boton porque cada container abre su modal, eso esta en la clase del container  -->
+    <div
+      class="modal fade"
+      id="modalPetShop"
+      tabindex="-1"
+      aria-labelledby="modalPetShopLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close ms-auto"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <h2 class="modal-title" id="modalPetShopLabel">Pet Shop</h2>
+
+            <!-- divisor con las estrellitas -->
+            <div
+              class="divisor d-flex align-items-center justify-content-center gap-3"
+            >
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+              <i class="fa-solid fa-star fs-4"></i>
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+            </div>
+
+            <img
+              src="./img/petshop.png"
+              class="img-fluid imagen-modal"
+              alt="Proyecto Pet Shop"
+            />
+
+            <p>
+              En este proyecto desarrollé una tienda de productos para mascotas,
+              con un catálogo de productos y un formulario de contacto. Trabajé
+              con HTML y CSS para que la página se adapte a distintos tamaños de
+              pantalla.
+            </p>
+
+            <a
+              href="https://syresil.github.io/petshop/"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-globe"></i> Visitar Sitio
+            </a>
+            <a
+              href="https://github.com/Syresil/petshop"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i> Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  fin modal -->
+    <!-- Modal Pizza -->
+    <!-- le quite el boton porque cada container abre su modal, eso esta en la clase del container  -->
+    <div
+      class="modal fade"
+      id="modalPizza"
+      tabindex="-1"
+      aria-labelledby="modalPizzaLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close ms-auto"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <h2 class="modal-title" id="modalPizzaLabel">Pizzería</h2>
+
+            <!-- divisor con las estrellitas -->
+            <div
+              class="divisor d-flex align-items-center justify-content-center gap-3"
+            >
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+              <i class="fa-solid fa-star fs-4"></i>
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+            </div>
+
+            <img
+              src="./img/piza.png"
+              class="img-fluid imagen-modal"
+              alt="Proyecto Pizzeria"
+            />
+
+            <p>
+              Diseñé una página web para una pizzería, jugando con la
+              distribución de imágenes, textos y colores. En este proyecto puse
+              en práctica el uso de Flexbox para organizar los elementos de la
+              página.
+            </p>
+
+            <a
+              href="https://syresil.github.io/pizza/"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-globe"></i> Visitar Sitio
+            </a>
+            <a
+              href="https://github.com/Syresil/pizza"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i> Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  fin modal -->
+    <!-- Modal GameShop -->
+    <!-- le quite el boton porque cada container abre su modal, eso esta en la clase del container  -->
+    <div
+      class="modal fade"
+      id="modalGameShop"
+      tabindex="-1"
+      aria-labelledby="modalGameShopLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header border-0">
+            <button
+              type="button"
+              class="btn-close ms-auto"
+              data-bs-dismiss="modal"
+              aria-label="Cerrar"
+            ></button>
+          </div>
+
+          <div class="modal-body text-center">
+            <h2 class="modal-title" id="modalGameShopLabel">Game Shop</h2>
+
+            <!-- divisor con las estrellitas -->
+            <div
+              class="divisor d-flex align-items-center justify-content-center gap-3"
+            >
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+              <i class="fa-solid fa-star fs-4"></i>
+              <hr class="border border-2 border-dark opacity-100 m-0" />
+            </div>
+
+            <img
+              src="./img/gameshop.png"
+              class="img-fluid imagen-modal"
+              alt="Proyecto GameShop"
+            />
+
+            <p>
+              Desarrolle una tienda de videojuegos y accesorios gamer. Trabaje
+              en el diseño de banners, tarjetas de productos y una navegación
+              que se adapta a diferentes dispositivos.
+            </p>
+
+            <a
+              href="https://syresil.github.io/gameshop/"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-solid fa-globe"></i> Visitar Sitio
+            </a>
+            <a
+              href="https://github.com/Syresil/gameshop"
+              class="btn btn-visitar"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fa-brands fa-github"></i> Ver Repositorio
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--  fin modal -->
+
+    <!-- MODAL CONTACTO -->
+    <div
+      class="modal fade"
+      id="modalContacto"
+      tabindex="-1"
+      aria-labelledby="tituloModalContacto"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content rounded-4">
+          <div class="modal-body text-center p-3">
+            <i class="fa-regular fa-circle-check text-primary fs-1 mb-3"></i>
+
+            <h4 id="tituloModalContacto" class="fw-bold fs-6">
+              ¡Gracias por contactarme!
+            </h4>
+
+            <p class="small my-3">
+              Gracias por visitar mi portfolio y dejarme tu mensaje.
+            </p>
+
+            <button
+              type="button"
+              class="btn btn-visitar btn-sm"
+              data-bs-dismiss="modal"
+              onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+            >
+              Volver al inicio
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
